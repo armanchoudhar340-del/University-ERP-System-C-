@@ -1,0 +1,8 @@
+S001 stud123 Aarav Shah CSE 86 91 Paid
+S002 stud234 Kavya Nair IT 79 87 Paid
+S003 stud345 Dev Malhotra CSE 83 90 Pending
+S004 stud456 Isha Chopra IT 75 84 Paid
+S005 stud567 Yash Trivedi CSE 88 93 Paid
+S006 stud678 Riya Agarwal IT 81 89 Pending
+S007 stud789 Aditya Joshi CSE 77 86 Paid
+S008 stud890 Tanvi Gupta IT 80 88 Paid

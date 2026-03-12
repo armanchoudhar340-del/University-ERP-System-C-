@@ -1,0 +1,6 @@
+C101 Programming_Fundamentals F001
+C102 Data_Structures F003
+C103 Database_Management F002
+C104 Operating_Systems F005
+C105 Computer_Networks F004
+C106 Object_Oriented_Programming F001
